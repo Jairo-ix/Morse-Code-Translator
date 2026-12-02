@@ -27,7 +27,6 @@ BSTNode *insertNode(BSTNode *root, char character, const char *morseCode) {
     } else if (character > root->character) {
         root->right = insertNode(root->right, character, morseCode);
     }
-    // Duplicate characters are ignored (no additional node created)
     return root;
 }
 
